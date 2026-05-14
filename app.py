@@ -12,7 +12,7 @@ st.subheader("Nhận diện loại ly nước & vật thể")
 # Cấu hình Gemini
 API_KEY = "AIzaSyBOireMm7Zep80uL9uMjAchlr2jpDUtQjs"  # Thay bằng API Key của bạn
 genai.configure(api_key=API_KEY)
-model = genai.GenerativeModel('gemini-2.5-flash')
+model = genai.GenerativeModel('gemini-1.5-flash')
 
 # Giao diện mở camera trên điện thoại
 img_file = st.camera_input("Quay camera vào vật thể")
